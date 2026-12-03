@@ -1,4 +1,4 @@
-{% set version = "2.10.1" %}
+{% set version = "2.12.0" %}
 
 package:
   name: landlab
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/landlab/landlab/archive/v{{ version }}.tar.gz
-  sha256: e6d14dbb9f06b4591895fbadce89cb8743c3e6e45b77190e4f077bb9ef42989e
+  sha256: 25ea2974e5e569bed1b6b814416b726bbc0c161e27129a0ddee4a0b5c40dae7a
 
 build:
   number: 0
